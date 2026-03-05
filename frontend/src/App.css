@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.app {
+  padding: 10px;
+}
+
+input {
+  padding: 6px;
+  margin-bottom: 10px;
+}
+
+.info {
+  margin-bottom: 8px;
+}
+
+.buttons button {
+  margin-right: 8px;
+  padding: 6px 10px;
+}
+
+.grid-container {
+  border: 1px solid #ccc;
+  overflow-y: auto;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 80px 260px 200px 120px;
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: #ddd;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.debug {
+  position: fixed;
+  right: 10px;
+  top: 120px;
+  background: black;
+  color: white;
+  padding: 10px;
+  font-size: 12px;
+}
